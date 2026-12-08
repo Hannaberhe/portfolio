@@ -4,7 +4,7 @@ Software Engineering student interested in AI, Data Analytics, and Cybersecurity
 
 ## About Me
 
-I am a second-year Software Engineering student at Addis Ababa Science and Technology University (AASTU). I am interested in Artificial Intelligence, Data Analytics, and Cybersecurity. I enjoy learning new technologies and building solutions that solve real-world problems.
+I am a third-year Software Engineering student at Addis Ababa Science and Technology University (AASTU). I am interested in Artificial Intelligence, Data Analytics, and Cybersecurity. I enjoy learning new technologies and building solutions that solve real-world problems.
 
 ## Skills
 
